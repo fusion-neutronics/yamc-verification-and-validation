@@ -1,0 +1,11 @@
+--extra-index-url https://shimwell.github.io/wheels
+# The shared vv package (records, plans, the vv command) from this checkout.
+-e ./packages/vv
+numpy
+pandas
+plotly>=5.0.0
+openmc
+openmc_data>=2.4.0
+# yamc from PyPI (up to 0.27.0 it pulls in the matching compiled yamc-core
+# wheel). Keep the minimum aligned with the latest release used for validation.
+yamc>=0.26.0
